@@ -7,7 +7,7 @@ import { storage } from "./storage";
 
 export type Lang = "zh" | "en";
 
-let current: Lang = storage.get<Lang>("neck.lang", "zh");
+let current: Lang = storage.get<Lang>("neck.lang", "en");
 if (typeof document !== "undefined") document.title = current === "zh" ? "颈间律动" : "Neck Rhythm";
 
 export function getLang(): Lang { return current; }
